@@ -18,6 +18,8 @@ class Settings(BaseSettings):
     groq_model: str = ""
     top_k: int = 4
     max_retries: int = 1
+    openai_base_url: str = ""
+    groq_base_url: str = ""
     admin_api_key: str = "change-me"
     audit_db_path: str = str(BASE_DIR / "data" / "audit.db")
     upload_dir: str = str(BASE_DIR / "uploads")

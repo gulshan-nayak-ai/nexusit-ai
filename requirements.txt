@@ -11,6 +11,7 @@ langchain-tavily
 langchain-pinecone
 langchain-text-splitters
 langchain-huggingface
+langchain-groq
 sentence-transformers
 pinecone
 openai

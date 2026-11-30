@@ -1,13 +1,27 @@
 # nexusit-ai
 An Agentic RAG Copilot for Enterprise IT Support — leveraging LLMs, LangGraph, knowledge retrieval, and AI-powered tools to automate troubleshooting and incident resolution.
 
-conda create -n project python=3.11 -y
-
-conda activate project
-
-pip install -r requirements.txt
-
 <img width="1341" height="669" alt="image" src="https://github.com/user-attachments/assets/957c2329-ab06-4b8f-882d-b201a3f2515a" />
+
+<img width="1350" height="625" alt="image" src="https://github.com/user-attachments/assets/aba9d903-e217-416f-bb18-9f022173a70b" />
+
+## Setup & Installation
+
+1. **Create and activate the Conda environment:**
+   ```bash
+   conda create -n project python=3.11 -y
+   conda activate project
+   ```
+
+2. **Install the required dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Run the application:**
+   ```bash
+   python run.py
+   ```
 
 
 # NexusIT AI

@@ -7,6 +7,9 @@ conda activate project
 
 pip install -r requirements.txt
 
+<img width="1341" height="669" alt="image" src="https://github.com/user-attachments/assets/957c2329-ab06-4b8f-882d-b201a3f2515a" />
+
+
 # NexusIT AI
 ### Enterprise IT Support Copilot powered by Agentic RAG
 
